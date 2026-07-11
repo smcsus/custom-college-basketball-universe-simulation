@@ -1,0 +1,290 @@
+COLLEGE BASKETBALL CONFERENCES
+17 Conferences x 16 Teams = 272 Teams
+
+APPALACHIAN
+East Tennessee State
+Belmont
+Murray State
+Austin Peay
+Liberty
+Radford
+Lipscomb
+George Mason
+Delaware
+Loyola (MD)
+Northern Kentucky
+William & Mary
+Lehigh
+James Madison
+Longwood
+Richmond
+
+ATLANTIC
+Duke
+Clemson
+Virginia
+Georgia Tech
+Miami
+VCU
+Syracuse
+North Carolina
+Davidson
+Boston College
+Louisville
+Florida State
+Virginia Tech
+Wake Forest
+NC State
+Pittsburgh
+
+EMPIRE
+Fordham
+NJIT
+Rider
+St. Francis
+St. Bonaventure
+Marist
+Stony Brook
+Wagner
+Fairleigh Dickinson
+Niagara
+Siena
+Monmouth
+St. Peter's
+Iona
+Colgate
+Manhattan
+
+GOLDEN
+UC Santa Barbara
+Sacramento State
+UC Irvine
+UC Davis
+San Diego
+Long Beach State
+Pepperdine
+Pacific
+UC Riverside
+Fresno State
+California Baptist
+Cal Poly
+San Francisco
+Northridge State
+Loyola Marymount
+Fullerton State
+
+GULF
+Wofford
+Tulane
+Florida Atlantic
+Nicholls State
+UNC Greensboro
+Florida Gulf Coast
+Campbell
+Furman
+Jacksonville State
+Winthrop
+Gardner-Webb
+NC A&T
+Southern Mississippi
+Georgia State
+Charleston
+Bethune-Cookman
+
+LAKES
+Robert Morris
+Fort Wayne
+Duquesne
+Wright State
+Akron
+Ohio
+Miami (OH)
+Detroit-Mercy
+Eastern Michigan
+Toledo
+Western Michigan
+Cleveland State
+Central Michigan
+Oakland
+Ball State
+Bowling Green
+
+MIDWEST
+Maryland
+Notre Dame
+Illinois
+Nebraska
+Michigan
+Michigan State
+Marquette
+Ohio State
+Wisconsin
+Penn State
+Rutgers
+Minnesota
+Iowa
+Purdue
+Indiana
+Northwestern
+
+MOUNTAIN
+Brigham Young
+Colorado State
+Nevada
+Utah State
+Wyoming
+UNLV
+Boise State
+Air Force
+Portland State
+Weber State
+Denver
+Seattle
+Northern Colorado
+Eastern Washington
+Utah Valley
+San Jose State
+
+NORTHEAST
+Providence
+St. John's
+Seton Hall
+Georgetown
+Buffalo
+Rhode Island
+Connecticut
+Villanova
+LIU-Brooklyn
+Vermont
+Hofstra
+St. Joseph's
+Northeastern
+Hartford
+Temple
+Old Dominion
+
+PACIFIC
+Stanford
+California
+Utah
+San Diego State
+Arizona
+UCLA
+Oregon
+Oregon State
+Gonzaga
+Washington
+Colorado
+Washington State
+USC
+Arizona State
+St. Mary's
+Hawaii
+
+PATRIOT
+Pennsylvania
+UMBC
+Yale
+Norfolk State
+Harvard
+Princeton
+New Hampshire
+Cornell
+Army
+Brown
+Navy
+Dartmouth
+Massachusetts
+Columbia
+Maine
+UMass-Lowell
+
+PLAINS
+South Dakota State
+Northern Illinois
+North Dakota State
+South Dakota
+Drake
+Illinois State
+Northern Iowa
+Montana
+Montana State
+Missouri-KC
+North Dakota
+Missouri State
+Idaho
+Omaha
+Idaho State
+Southern Illinois
+
+SOUTH
+Kansas
+Baylor
+West Virginia
+Southern Methodist
+Iowa State
+Texas Christian
+Kansas State
+Oklahoma State
+Oklahoma
+Texas
+Stephen F. Austin
+Tulsa
+Houston
+Texas Tech
+Louisiana Tech
+Louisiana-Lafayette
+
+SOUTHEAST
+Vanderbilt
+Central Florida
+Georgia
+Kentucky
+Arkansas
+Florida
+Mississippi State
+LSU
+Ole Miss
+Missouri
+Auburn
+South Florida
+Tennessee
+South Carolina
+Alabama
+Texas A&M
+
+SOUTHWEST
+Rice
+North Texas
+New Mexico
+Grand Canyon
+Prairie View A&M
+Northern Arizona
+New Mexico State
+Sam Houston State
+UTSA
+Oral Roberts
+Lamar
+UT Arlington
+Arkansas State
+Texas Southern
+Texas State
+Southern Utah
+
+VALLEY
+Cincinnati
+Creighton
+Xavier
+Middle Tennessee State
+Western Kentucky
+Loyola-Chicago
+Butler
+Marshall
+Bradley
+Wichita State
+St. Louis
+Indiana State
+Valparaiso
+DePaul
+Dayton
+Memphis
