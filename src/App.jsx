@@ -8,7 +8,11 @@ import ConferenceDetail from './pages/ConferenceDetail';
 import SchoolDetail from './pages/SchoolDetail';
 import Champions from './pages/Champions';
 import TitleLeaders from './pages/TitleLeaders';
+import ConferenceHistory from './pages/ConferenceHistory';
 import PerfectSeasons from './pages/PerfectSeasons';
+import RepeatWinners from './pages/RepeatWinners';
+import CenturyChampions from './pages/CenturyChampions';
+import CoachDetail from './pages/CoachDetail';
 import Schools from './pages/Schools';
 
 export default function App() {
@@ -50,11 +54,15 @@ export default function App() {
           <Route index element={<Home data={data} />} />
           <Route path="conferences" element={<Conferences data={data} />} />
           <Route path="conferences/:slug" element={<ConferenceDetail data={data} />} />
+          <Route path="conferences/:slug/history" element={<ConferenceHistory data={data} />} />
           <Route path="schools" element={<Schools data={data} />} />
           <Route path="schools/:slug" element={<SchoolDetail data={data} />} />
+          <Route path="schools/:slug/coaches/:coachSlug" element={<CoachDetail data={data} />} />
           <Route path="champions" element={<Champions data={data} />} />
           <Route path="champions/leaders" element={<TitleLeaders data={data} />} />
           <Route path="perfect-seasons" element={<PerfectSeasons data={data} />} />
+          <Route path="repeat-winners" element={<RepeatWinners data={data} />} />
+          <Route path="century-champions" element={<CenturyChampions data={data} />} />
         </Route>
       </Routes>
     </DataContext.Provider>

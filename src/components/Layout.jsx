@@ -6,6 +6,8 @@ const nav = [
   { to: '/conferences', label: 'Conferences' },
   { to: '/schools', label: 'Schools' },
   { to: '/champions', label: 'Champions' },
+  { to: '/repeat-winners', label: 'Repeat Winners' },
+  { to: '/century-champions', label: 'Centuries' },
   { to: '/perfect-seasons', label: '40-0 Club' },
 ];
 
@@ -34,9 +36,9 @@ export default function Layout({ data }) {
             <span className="badge-label">{latest.year} Champion</span>
             <Link to={`/schools/${latest.schoolSlug}`} className="badge-champion">
               <TeamLogo slug={latest.schoolSlug} name={latest.schoolName} hasLogo={latest.hasLogo} size="xs" />
-              <span>{latest.teamName || latest.school}</span>
+              <span className="badge-champion-name">{latest.teamName || latest.school}</span>
+              <span className="badge-record">{latest.record}</span>
             </Link>
-            <span className="badge-record">{latest.record}</span>
           </div>
         </div>
       </header>

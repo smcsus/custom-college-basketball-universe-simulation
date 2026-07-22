@@ -33,6 +33,7 @@ Source files live in `txt/`:
 - `conferences.txt` — 16 conferences, 256 schools
 - `national_champions.txt` — title history by year
 - `team_names.txt` — school names and mascots
+- `{slug}_conference_history.txt` — optional per-conference history (Appalachian exists; see `CONTEXT.md`)
 
 Logo source files go in `logos_school/`. Running `npm run parse` matches them to schools and copies them to `public/logos/`. Filename overrides are configured in `scripts/match-logos.js`.
 
@@ -50,7 +51,14 @@ src/              React app
 
 - `/` — Home
 - `/conferences` — Conference list and detail
+- `/conferences/:slug/history` — Full conference championship rankings (where history data exists)
 - `/schools` — School directory and profiles
 - `/champions` — Full title history
 - `/champions/leaders` — Schools ranked by titles
 - `/perfect-seasons` — 40-0 seasons
+
+## Project context (for developers & AI)
+
+- **`CONTEXT.md`** — Complete website spec: all pages, data schema, design system, workflows
+- **`AGENTS.md`** — AI agent quick-start
+- **`.cursor/rules/`** — Cursor rules (core, UI, data, logos, conferences, git)

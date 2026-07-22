@@ -1,14 +1,18 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SectionHeader, StatCard, RecordBadge, SchoolLink } from '../components/UI';
 import TeamLogo from '../components/TeamLogo';
 
 export default function Home({ data }) {
+  const [firstTimeOpen, setFirstTimeOpen] = useState(false);
   const latest = data.champions[data.champions.length - 1];
   const recent = [...data.champions].slice(-8).reverse();
   const topTitles = [...data.schools]
     .filter((s) => s.titles.length)
     .sort((a, b) => b.titles.length - a.titles.length)
     .slice(0, 8);
+  const firstTimeWinners = data.firstTimeWinners || [];
+  const latestFirst = data.latestFirstTimeWinner || firstTimeWinners[0];
 
   return (
     <>
@@ -46,6 +50,60 @@ export default function Home({ data }) {
           <StatCard label="Latest Title" value={latest.record} sub={`${latest.school} · ${latest.year}`} to={`/schools/${latest.schoolSlug}`} />
         </div>
       </section>
+
+      {latestFirst && (
+        <section className={`first-time-panel${firstTimeOpen ? ' open' : ''}`}>
+          <button
+            type="button"
+            className="first-time-toggle"
+            onClick={() => setFirstTimeOpen((open) => !open)}
+            aria-expanded={firstTimeOpen}
+          >
+            <div className="first-time-toggle-main">
+              <span className="first-time-label">Most Recent First-Time Champion</span>
+              <Link
+                to={`/schools/${latestFirst.slug}`}
+                className="highlight-school-link"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <TeamLogo
+                  slug={latestFirst.slug}
+                  name={latestFirst.name}
+                  hasLogo={latestFirst.hasLogo}
+                  size="sm"
+                />
+                {latestFirst.teamName || latestFirst.name}
+                <span className="first-time-meta">
+                  {latestFirst.year} · {latestFirst.record}
+                  {latestFirst.conference ? ` · ${latestFirst.conference}` : ''}
+                </span>
+              </Link>
+            </div>
+            <span className="first-time-chevron" aria-hidden="true">
+              {firstTimeOpen ? 'Hide list' : `Show ${firstTimeWinners.length} first-time winners`}
+            </span>
+          </button>
+
+          {firstTimeOpen && (
+            <div className="first-time-list">
+              {firstTimeWinners.map((winner, i) => (
+                <Link
+                  key={`${winner.slug}-${winner.year}`}
+                  to={`/schools/${winner.slug}`}
+                  className="first-time-row"
+                >
+                  <span className="first-time-rank">{i + 1}</span>
+                  <span className="first-time-year">{winner.year}</span>
+                  <TeamLogo slug={winner.slug} name={winner.name} hasLogo={winner.hasLogo} size="sm" />
+                  <span className="first-time-school">{winner.teamName || winner.name}</span>
+                  <span className="first-time-conf">{winner.conference || '—'}</span>
+                  <RecordBadge record={winner.record} perfectSeason={winner.perfectSeason} size="sm" />
+                </Link>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
 
       <div className="content-grid">
         <section className="panel">

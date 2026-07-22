@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import TeamLogo from './TeamLogo';
 
-export function StatCard({ label, value, sub, to }) {
+export function StatCard({ label, value, sub, to, highlight }) {
   const inner = (
     <>
       <span className="stat-label">{label}</span>
@@ -9,12 +9,13 @@ export function StatCard({ label, value, sub, to }) {
       {sub && <span className="stat-sub">{sub}</span>}
     </>
   );
+  const className = `stat-card${to ? ' link-card' : ''}${highlight ? ' stat-card-highlight' : ''}`;
   return to ? (
-    <Link to={to} className="stat-card link-card">
+    <Link to={to} className={className}>
       {inner}
     </Link>
   ) : (
-    <div className="stat-card">{inner}</div>
+    <div className={className}>{inner}</div>
   );
 }
 

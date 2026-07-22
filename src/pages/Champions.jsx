@@ -52,6 +52,20 @@ export default function Champions({ data }) {
         </Link>
       </section>
 
+      <section className="highlight-strip">
+        <span>Repeat Winners</span>
+        <Link to="/repeat-winners">
+          {data.meta.titleStreaks} consecutive streaks · {data.meta.repeatWinnerSchools} schools have gone back-to-back or better
+        </Link>
+      </section>
+
+      <section className="highlight-strip">
+        <span>Century Champions</span>
+        <Link to="/century-champions">
+          {data.meta.centuryCount} centuries · click to see who dominated each 100-year span
+        </Link>
+      </section>
+
       <div className="content-grid">
         <section className="panel">
           <SectionHeader
